@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Louis Fostier, currently phd student in applied mathematics for biology.
 - 👀 I’m interested in modeling, numerical simulation of pde, and inverse problem
-- 📫 How to reach me : louis.fostier@inrae.fr, louis.fostier@inria.fr
+- 📫 How to reach me : louis.fostier@inria.fr
 
 <!---
 lfostier/lfostier is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
